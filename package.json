@@ -1,0 +1,15 @@
+{
+  "name": "coolify-deploy-youtube-example",
+  "version": "1.0.0",
+  "description": "App super simples para demonstrar deploy no Coolify",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
